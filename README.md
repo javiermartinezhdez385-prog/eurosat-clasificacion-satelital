@@ -1,7 +1,7 @@
 # Clasificación de uso de suelo con imágenes satelitales (EuroSAT)
 
 Proyecto final de **Redes Neuronales y Aprendizaje Profundo**
-Por: Javier Martínez Hernández
+Alumno: Javier Martínez Hernández
 
 ## De qué trata
 
